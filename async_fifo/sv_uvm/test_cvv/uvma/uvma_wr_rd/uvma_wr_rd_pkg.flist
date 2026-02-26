@@ -1,0 +1,13 @@
+// Toy4Joy_DV — Educational verification example
+// Source: Core-V-Verif TB architecture (adapted for async FIFO)
+// Author: Yilou Wang
+// License: MIT
+
+
+// Directives
++incdir+${DV_UVMA_WR_RD_PATH}
++incdir+${DV_UVMA_WR_RD_PATH}/seq
++incdir+${DV_UVMA_WR_RD_PATH}/cov
+
+// Files
+${DV_UVMA_WR_RD_PATH}/uvma_wr_rd_pkg.sv

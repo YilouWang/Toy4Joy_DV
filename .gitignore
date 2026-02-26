@@ -1,0 +1,34 @@
+# Simulation artifacts (only build output dirs, not source sim/ dirs)
+**/sim/*-build/
+obj_dir/
+*.vcd
+*.fst
+*.dat
+
+# Build artifacts
+*.o
+*.a
+*.d
+*.x
+.build/
+
+# Verilator generated (pattern: SIM_NAME-sim/, e.g. top-sim/, simple_demo_tb-sim/)
+*_demo_tb-sim/
+top-sim/
+uvmt_fifo_tb-sim/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.eggs/
+results.xml
+sim_build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

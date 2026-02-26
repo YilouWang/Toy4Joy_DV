@@ -1,0 +1,6 @@
+[submodule "verilator"]
+	path = verilator
+	url = https://github.com/YilouWang/verilator.git
+[submodule "uvm-verilator"]
+	path = uvm-verilator
+	url = https://github.com/YilouWang/uvm-verilator.git
